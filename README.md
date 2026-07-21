@@ -82,15 +82,17 @@ pip install numpy matplotlib scikit-image opencv-python scipy
 
 ---
 
-## Repository Structure
+## 📂 Repository Structure
+
+```text
 .
-├── CV_MidTerm.ipynb # Main notebook (all three parts)
-├── es1/ # Provided dataset
-│ ├── Background.jpg
-│ ├── EmptyScene01.jpg
-│ ├── EmptyScene02.jpg
-│ └── video/ # Frame sequence (frame0250.jpg – frame0320.jpg)
-└── my_video.mp4 # Self-acquired outdoor video (Part 3)
+├──  CV_MidTerm.ipynb      # Main notebook (all three parts)
+├──  es1/                  # Provided dataset
+│   ├──  Background.jpg
+│   ├──  EmptyScene01.jpg
+│   ├──  EmptyScene02.jpg
+│   └──  video/            # Frame sequence (frame0250.jpg – frame0320.jpg)
+└──  my_video.mp4          # Self-acquired outdoor video (Part 3)
 
 ---
 
