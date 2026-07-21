@@ -93,7 +93,7 @@ pip install numpy matplotlib scikit-image opencv-python scipy
 │   ├──  EmptyScene02.jpg
 │   └──  video/            # Frame sequence (frame0250.jpg – frame0320.jpg)
 └──  my_video.mp4          # Self-acquired outdoor video (Part 3)
-
+```
 ---
 
 ## Usage
